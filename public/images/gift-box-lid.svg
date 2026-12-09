@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 48" fill="none">
+  <defs>
+    <linearGradient id="lid-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8B94A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#E8B94A" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFEDB3" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#E8B94A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#E8B94A" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lid-glow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="24" y1="24" x2="508" y2="24" stroke="url(#lid-gold)" stroke-width="1.4" filter="url(#lid-glow)"/>
+  <line x1="572" y1="24" x2="1056" y2="24" stroke="url(#lid-gold)" stroke-width="1.4" filter="url(#lid-glow)"/>
+  <path d="M540 8 L546 20 L558 24 L546 28 L540 40 L534 28 L522 24 L534 20 Z" fill="#FFEDB3" stroke="#E8B94A" stroke-width="1.1" filter="url(#lid-glow)"/>
+  <circle cx="508" cy="24" r="2.2" fill="#E8B94A"/>
+  <circle cx="572" cy="24" r="2.2" fill="#E8B94A"/>
+</svg>

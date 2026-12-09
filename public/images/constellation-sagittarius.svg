@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <line x1="24" y1="66" x2="46" y2="46" stroke="#E8B94A" stroke-width="1.15" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="46" y1="46" x2="74" y2="24" stroke="#E8B94A" stroke-width="1.15" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="56" y1="26" x2="74" y2="24" stroke="#E8B94A" stroke-width="1.15" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="74" y1="24" x2="72" y2="44" stroke="#E8B94A" stroke-width="1.15" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="46" y1="46" x2="44" y2="70" stroke="#E8B94A" stroke-width="1.15" stroke-linecap="round" stroke-opacity="0.75"/>
+  <circle cx="24" cy="66" r="2.3" fill="#FFEDB3"/>
+  <circle cx="24" cy="66" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+  <circle cx="46" cy="46" r="2.3" fill="#FFEDB3"/>
+  <circle cx="46" cy="46" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+  <circle cx="74" cy="24" r="2.3" fill="#FFEDB3"/>
+  <circle cx="74" cy="24" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+  <circle cx="56" cy="26" r="2.3" fill="#FFEDB3"/>
+  <circle cx="56" cy="26" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+  <circle cx="72" cy="44" r="2.3" fill="#FFEDB3"/>
+  <circle cx="72" cy="44" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+  <circle cx="44" cy="70" r="2.3" fill="#FFEDB3"/>
+  <circle cx="44" cy="70" r="4.5" fill="#E8B94A" fill-opacity="0.26"/>
+</svg>

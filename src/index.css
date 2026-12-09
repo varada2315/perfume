@@ -1,0 +1,612 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FFF6EF;
+  --ink: #2B1B6E;
+  --violet: #5B3FB8;
+  --night: #1E1052;
+  --lavender: #E4DCF6;
+  --butter: #FFEDB3;
+  --sky: #D0E7F5;
+  --blush: #F6D3E8;
+  --gold: #E8B94A;
+  --body: #5E5A78;
+}
+
+@layer base {
+  html {
+    background-color: var(--cream);
+    color: var(--body);
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--cream);
+    color: var(--body);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: 'Fraunces', Georgia, serif;
+    color: var(--ink);
+    font-variation-settings: "SOFT" 100, "WONK" 0;
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--violet);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+.eyebrow {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--body);
+}
+
+.storybook-card {
+  border-radius: 28px;
+  box-shadow: 0 20px 50px -20px rgba(91, 63, 184, 0.35);
+  padding: 32px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 28px;
+  border-radius: 9999px;
+  background-color: var(--violet);
+  color: var(--cream);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+  border: 2px solid transparent;
+  box-shadow: 0 12px 28px -10px rgba(91, 63, 184, 0.55);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-color: #4D33A6;
+  box-shadow: 0 16px 32px -10px rgba(91, 63, 184, 0.65);
+}
+
+.btn-primary:active {
+  transform: translateY(0px);
+}
+
+.btn-primary .btn-sparkle {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  opacity: 0.85;
+}
+
+.btn-primary:hover .btn-sparkle {
+  transform: rotate(22deg) scale(1.22);
+  opacity: 1;
+}
+
+/* Subtle cosmic shimmer sweep across primary hero/CTA buttons */
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: -40% auto -40% -70%;
+  width: 55%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 246, 239, 0.28) 45%,
+    rgba(255, 237, 179, 0.42) 52%,
+    transparent 100%
+  );
+  transform: skewX(-20deg) translate3d(0, 0, 0);
+  animation: btnShimmerSweep 5.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 28px;
+  border-radius: 9999px;
+  background-color: transparent;
+  color: var(--ink);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border: 2px solid var(--ink);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  background-color: rgba(43, 27, 110, 0.06);
+}
+
+.btn-secondary-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 28px;
+  border-radius: 9999px;
+  background-color: rgba(255, 246, 239, 0.08);
+  color: var(--cream);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  border: 2px solid rgba(255, 246, 239, 0.72);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-secondary-light:hover {
+  transform: translateY(-2px);
+  background-color: rgba(255, 246, 239, 0.18);
+  border-color: var(--cream);
+}
+
+/* Soft painterly grain overlay for dark --night sections */
+.cosmic-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  opacity: 0.065;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+/* Card hover shimmer sweep (Bottled Starlight / Scents) */
+.card-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -20%;
+  left: -90%;
+  width: 65%;
+  height: 140%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.36) 48%,
+    rgba(255, 237, 179, 0.28) 54%,
+    transparent 100%
+  );
+  transform: skewX(-18deg) translate3d(0, 0, 0);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.card-shimmer:hover::after {
+  opacity: 1;
+  transform: skewX(-18deg) translate3d(340%, 0, 0);
+}
+
+/* Soft gold text glow for cosmic storybook highlights */
+.text-gold-glow {
+  text-shadow: 0 0 26px rgba(232, 185, 74, 0.58), 0 0 10px rgba(255, 237, 179, 0.42);
+}
+
+.text-starlight-glow {
+  text-shadow: 0 4px 28px rgba(30, 16, 82, 0.65), 0 0 24px rgba(246, 211, 232, 0.34);
+}
+
+/* Slow dreamy ambient & cosmic animations (transform/opacity only) */
+@keyframes floatCloud {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(14px, -8px, 0);
+  }
+}
+
+@keyframes floatCloudReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-16px, -6px, 0);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.24;
+    transform: scale(0.84);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.16);
+  }
+}
+
+@keyframes bottleHover {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes heroBottleBob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(-2.5deg);
+  }
+}
+
+@keyframes dustRise {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.75);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(10px, -64px, 0) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes auraPulseSlow {
+  0%, 100% {
+    transform: scale(0.97) rotate(0deg);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.04) rotate(180deg);
+    opacity: 1;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverseSlow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes mistDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+    opacity: 0.76;
+  }
+  50% {
+    transform: translate3d(4px, -10px, 0) scale(1.05) rotate(3deg);
+    opacity: 0.96;
+  }
+}
+
+@keyframes shootingStreak {
+  0%, 84% {
+    transform: translate3d(0, 0, 0) rotate(-24deg) scaleX(0.2);
+    opacity: 0;
+  }
+  88% {
+    opacity: 0.95;
+  }
+  96% {
+    transform: translate3d(-260px, 115px, 0) rotate(-24deg) scaleX(1.1);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(-260px, 115px, 0) rotate(-24deg) scaleX(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes btnShimmerSweep {
+  0%, 72% {
+    transform: skewX(-20deg) translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  78% {
+    opacity: 1;
+  }
+  94% {
+    transform: skewX(-20deg) translate3d(460%, 0, 0);
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes miniOrbit {
+  0% {
+    transform: rotate(0deg) translateX(74px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(74px) rotate(-360deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatCloud 10s ease-in-out infinite;
+}
+
+.animate-float-slower {
+  animation: floatCloudReverse 12s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.animate-bottle {
+  animation: bottleHover 5.5s ease-in-out infinite;
+}
+
+.animate-hero-bottle {
+  animation: heroBottleBob 6s ease-in-out infinite;
+}
+
+.animate-dust-rise {
+  animation: dustRise 6.8s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 48s linear infinite;
+}
+
+.animate-spin-very-slow {
+  animation: spinSlow 110s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spinReverseSlow 64s linear infinite;
+}
+
+.animate-aura-pulse {
+  animation: auraPulseSlow 26s ease-in-out infinite;
+}
+
+.animate-mist {
+  animation: mistDrift 8s ease-in-out infinite;
+}
+
+.animate-mist-fast {
+  animation: mistDrift 3.6s ease-in-out infinite;
+}
+
+.animate-shooting-star {
+  animation: shootingStreak 7.4s ease-out infinite;
+}
+
+.animate-mini-orbit {
+  animation: miniOrbit 14s linear infinite;
+}
+
+/* ================================================================ */
+/* RELIABLE CROSS-BROWSER ZODIAC ORBIT (CSS TRANSFORM + SAFARI/IOS) */
+/* ================================================================ */
+@-webkit-keyframes starloreOrbitCW {
+  from {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes starloreOrbitCW {
+  from {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@-webkit-keyframes starloreOrbitCCW {
+  from {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(-360deg);
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes starloreOrbitCCW {
+  from {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(-360deg);
+    transform: rotate(-360deg);
+  }
+}
+
+.orbit-stage {
+  --orbit-r: clamp(110px, 18vw, 230px);
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--orbit-r) * 2);
+  height: calc(var(--orbit-r) * 2);
+  margin-top: calc(var(--orbit-r) * -1);
+  margin-left: calc(var(--orbit-r) * -1);
+  -webkit-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  -webkit-animation: starloreOrbitCW 60s linear infinite;
+  animation: starloreOrbitCW 60s linear infinite;
+  animation-play-state: running;
+  -webkit-animation-play-state: running;
+}
+
+.orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%) rotate(var(--orbit-angle)) translateX(var(--orbit-r)) rotate(calc(var(--orbit-angle) * -1));
+  transform: translate(-50%, -50%) rotate(var(--orbit-angle)) translateX(var(--orbit-r)) rotate(calc(var(--orbit-angle) * -1));
+}
+
+.orbit-upright {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  -webkit-animation: starloreOrbitCCW 60s linear infinite;
+  animation: starloreOrbitCCW 60s linear infinite;
+  animation-play-state: running;
+  -webkit-animation-play-state: running;
+}
+
+.orbit.orbit-paused,
+.orbit.orbit-paused .orbit-upright {
+  -webkit-animation-play-state: paused !important;
+  animation-play-state: paused !important;
+}
+
+.orbit.orbit-raf,
+.orbit.orbit-raf .orbit-upright {
+  -webkit-animation: none !important;
+  animation: none !important;
+}
+
+/* Pause all CSS animations when browser tab is hidden */
+html.animations-paused *,
+html.animations-paused *::before,
+html.animations-paused *::after {
+  animation-play-state: paused !important;
+}
+
+/* Custom sleek scrollbar for the 12 zodiac medallion rail */
+.zodiac-rail {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(91, 63, 184, 0.25) transparent;
+}
+
+.zodiac-rail::-webkit-scrollbar {
+  height: 6px;
+}
+
+.zodiac-rail::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.zodiac-rail::-webkit-scrollbar-thumb {
+  background-color: rgba(91, 63, 184, 0.24);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-float-slower,
+  .animate-twinkle,
+  .animate-bottle,
+  .animate-hero-bottle,
+  .animate-dust-rise,
+  .animate-spin-slow,
+  .animate-spin-very-slow,
+  .animate-spin-reverse-slow,
+  .animate-aura-pulse,
+  .animate-mist,
+  .animate-mist-fast,
+  .animate-shooting-star,
+  .animate-mini-orbit,
+  .btn-shimmer::after {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+  /* Keep the zodiac orbit moving calmly at 150s per revolution under reduced motion */
+  .orbit {
+    -webkit-animation: starloreOrbitCW 150s linear infinite !important;
+    animation: starloreOrbitCW 150s linear infinite !important;
+  }
+  .orbit-upright {
+    -webkit-animation: starloreOrbitCCW 150s linear infinite !important;
+    animation: starloreOrbitCCW 150s linear infinite !important;
+  }
+  .orbit.orbit-paused,
+  .orbit.orbit-paused .orbit-upright {
+    -webkit-animation-play-state: paused !important;
+    animation-play-state: paused !important;
+  }
+  .orbit.orbit-raf,
+  .orbit.orbit-raf .orbit-upright {
+    -webkit-animation: none !important;
+    animation: none !important;
+  }
+}

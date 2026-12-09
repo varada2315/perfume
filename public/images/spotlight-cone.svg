@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cone-beam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFEDB3" stop-opacity="0.58"/>
+      <stop offset="35%" stop-color="#FFF6EF" stop-opacity="0.30"/>
+      <stop offset="78%" stop-color="#F6D3E8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFF6EF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cone-soft" x="-25%" y="-10%" width="150%" height="125%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <polygon points="186,-10 294,-10 456,540 24,540" fill="url(#cone-beam)" filter="url(#cone-soft)"/>
+  <ellipse cx="240" cy="4" rx="68" ry="18" fill="#FFF6EF" fill-opacity="0.55" filter="url(#cone-soft)"/>
+</svg>

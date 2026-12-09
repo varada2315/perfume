@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <circle cx="300" cy="300" r="286" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 7"/>
+  <circle cx="300" cy="300" r="268" stroke="#E8B94A" stroke-width="1.2" stroke-opacity="0.55"/>
+  <circle cx="300" cy="300" r="182" stroke="#E8B94A" stroke-width="1.1" stroke-opacity="0.48"/>
+  <circle cx="300" cy="300" r="118" stroke="#E8B94A" stroke-width="0.8" stroke-opacity="0.28" stroke-dasharray="5 6"/>
+  <circle cx="300" cy="300" r="56" stroke="#E8B94A" stroke-width="0.8" stroke-opacity="0.24"/>
+  <line x1="300.00" y1="118.00" x2="300.00" y2="32.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="391.00" y1="142.38" x2="434.00" y2="67.91" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="457.62" y1="209.00" x2="532.09" y2="166.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="482.00" y1="300.00" x2="568.00" y2="300.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="457.62" y1="391.00" x2="532.09" y2="434.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="391.00" y1="457.62" x2="434.00" y2="532.09" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="300.00" y1="482.00" x2="300.00" y2="568.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="209.00" y1="457.62" x2="166.00" y2="532.09" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="142.38" y1="391.00" x2="67.91" y2="434.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="118.00" y1="300.00" x2="32.00" y2="300.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="142.38" y1="209.00" x2="67.91" y2="166.00" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <line x1="209.00" y1="142.38" x2="166.00" y2="67.91" stroke="#E8B94A" stroke-width="0.9" stroke-opacity="0.45"/>
+  <circle cx="300.00" cy="22.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="439.00" cy="59.24" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="540.76" cy="161.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="578.00" cy="300.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="540.76" cy="439.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="439.00" cy="540.76" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="300.00" cy="578.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="161.00" cy="540.76" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="59.24" cy="439.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="22.00" cy="300.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="59.24" cy="161.00" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <circle cx="161.00" cy="59.24" r="2.2" fill="#E8B94A" fill-opacity="0.7"/>
+  <text x="358.49" y="81.70" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♈</text>
+  <text x="459.81" y="140.19" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♉</text>
+  <text x="518.30" y="241.51" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♊</text>
+  <text x="518.30" y="358.49" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♋</text>
+  <text x="459.81" y="459.81" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♌</text>
+  <text x="358.49" y="518.30" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♍</text>
+  <text x="241.51" y="518.30" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♎</text>
+  <text x="140.19" y="459.81" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♏</text>
+  <text x="81.70" y="358.49" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♐</text>
+  <text x="81.70" y="241.51" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♑</text>
+  <text x="140.19" y="140.19" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♒</text>
+  <text x="241.51" y="81.70" fill="#E8B94A" fill-opacity="0.82" font-size="22" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif">♓</text>
+</svg>

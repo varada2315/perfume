@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 110" preserveAspectRatio="none" fill="none">
+  <defs>
+    <filter id="gouache-rough" x="-2%" y="-15%" width="104%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.08" numOctaves="3" seed="7" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </defs>
+  <path
+    filter="url(#gouache-rough)"
+    d="M-20 42 C 160 88, 360 96, 560 72 C 740 50, 920 82, 1130 68 C 1270 59, 1370 40, 1460 28 L 1460 120 L -20 120 Z"
+    fill="#FFF6EF"
+  />
+</svg>
